@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AetherPay Media — Verified B2B Lead + Outreach Drop (Live Sample)</title>
+  <style>
+    :root { --bg:#080c14; --surface:#111827; --border:#25324a; --text:#f8fafc; --muted:#94a3b8; --green:#10b981; --cyan:#38bdf8; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--bg); color:var(--text); font-family:-apple-system,BlinkMacSystemFont,"Inter",sans-serif; padding:24px 16px 56px; line-height:1.5; }
+    .wrap { max-width:1120px; margin:0 auto; }
+    .top { display:flex; justify-content:space-between; align-items:flex-end; gap:16px; flex-wrap:wrap; margin-bottom:20px; }
+    h1 { margin:0 0 6px; font-size:1.7rem; letter-spacing:-0.02em; }
+    .sub { margin:0; color:var(--muted); font-size:0.95rem; }
+    .controls { display:flex; gap:10px; flex-wrap:wrap; margin-bottom:16px; align-items:center; }
+    .chip { background:var(--surface); border:1px solid var(--border); color:var(--text); padding:7px 13px; border-radius:999px; font-size:0.82rem; font-weight:700; cursor:pointer; }
+    .chip.active, .chip:hover { border-color:var(--cyan); color:var(--cyan); }
+    .btn { display:inline-flex; align-items:center; justify-content:center; padding:10px 16px; border-radius:10px; font-weight:700; font-size:0.86rem; text-decoration:none; border:1px solid var(--border); background:var(--surface); color:var(--text); }
+    .btn-primary { background:var(--green); color:#03150e; border-color:var(--green); }
+    .table-wrap { overflow-x:auto; background:var(--surface); border:1px solid var(--border); border-radius:14px; }
+    table { width:100%; border-collapse:collapse; font-size:0.84rem; }
+    th, td { text-align:left; padding:12px 14px; border-bottom:1px solid var(--border); vertical-align:top; }
+    th { font-size:0.72rem; text-transform:uppercase; letter-spacing:0.06em; color:var(--muted); white-space:nowrap; }
+    .badge { display:inline-block; font-size:0.72rem; font-weight:700; padding:2px 8px; border-radius:999px; background:rgba(56,189,248,0.14); color:var(--cyan); }
+    .cta-box { margin-top:22px; background:linear-gradient(135deg,rgba(16,185,129,0.14),rgba(56,189,248,0.12)); border:1px solid rgba(56,189,248,0.35); border-radius:14px; padding:20px; display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <h1>Verified B2B Lead + Outreach Drop (Live 10-Lead Sample)</h1>
+        <p class="sub">Every row is hand-verified with live website/IG pain points, real contact numbers, and a custom 3-line pitch angle.</p>
+      </div>
+      <div style="display:flex; gap:10px; flex-wrap:wrap;">
+        <a class="btn" href="sample-houston-high-ticket-leads.csv" download>Download Sample CSV</a>
+        <a class="btn btn-primary" href="https://cash.app/$fireffl" target="_blank" rel="noopener">Pay via Cash App ($250–$500)</a>
+      </div>
+    </div>
+
+    <div class="controls" id="filterBar">
+      <button class="chip active" data-v="all">All 10 Leads</button>
+      <button class="chip" data-v="home_services">Plumbing / HVAC / Roofing</button>
+      <button class="chip" data-v="auto_remodel">Auto Detailing &amp; Ceramic</button>
+      <button class="chip" data-v="medspa">Med Spas &amp; Aesthetics</button>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Business &amp; Vertical</th>
+            <th>Verified Contact</th>
+            <th>Reputation</th>
+            <th>Audited Pain Point</th>
+            <th>Target Deal</th>
+          </tr>
+        </thead>
+        <tbody id="leadBody"></tbody>
+      </table>
+    </div>
+
+    <div class="cta-box">
+      <div>
+        <strong style="font-size:1.05rem;">Need 50–150 Verified Local or B2B Leads in Your Niche?</strong>
+        <p class="sub" style="margin-top:4px;">Starter 50-Lead Drop: <strong>$250</strong> · Pro 150-Lead + Custom 3-Line Outreach Scripts: <strong>$500</strong> · Delivered in 24 hours. Cash App ($fireffl) or <strong>Zelle also accepted</strong> (DM @aetherpaymedia or reply for Zelle details).</p>
+      </div>
+      <a class="btn btn-primary" href="https://cash.app/$fireffl" target="_blank" rel="noopener">Order via Cash App ($fireffl)</a>
+    </div>
+  </div>
+  <script>
+    const LEADS = [{"businessName":"All in the Family Plumbing","vertical":"home_services","category":"Emergency Plumbing & Water Heaters","city":"12218 Jones Road, Suite D #119, Houston, TX 77070","phone":"(832) 285-7061","rating":"4.7★ (77 reviews)","reviewCount":"","headline":"Houston Master Plumber — Fast 24/7 Repairs & Water Heaters","subheadline":"Led by Master Plumber Mark Phillippe (RMPL #21138). Serving NW Houston & 77070 with upfront pricing, zero surprises, and same-day dispatch.","offerPrice":"$750","carePrice":"$149/mo","services":[{"title":"24/7 Emergency Leak & Drain Repair","desc":"Rapid slab leak detection, burst pipe fixes, and hydro-jet drain clearing across Greater Houston."},{"title":"Tank & Tankless Water Heaters","desc":"Same-day water heater diagnostics, repairs, and high-efficiency replacements with full warranty."},{"title":"Whole-Home Repiping & Fixtures","desc":"Clean PEX/copper repipes, sewer line camera inspections, and code-compliant installations."}],"priority":1,"verifiedPain":"Site timed out (>8s) on live audit, stale 2024 awards copy, typos ('Sing-up'), /contact-us-1 URL, no instant booking/estimate funnel.","email":"service@allinthefamilyplumbing.com","website":"https://allinthefamilyplumbing.com/"},{"businessName":"Father & Son's Mobile Detailing Houston","vertical":"auto_remodel","category":"Mobile Auto Detailing & Ceramic Coating","city":"Houston / Fort Bend, TX","phone":"(713) 373-1183","rating":"5.0★ (~120 reviews)","reviewCount":"","headline":"5.0★ Driveway Detailing & Ceramic Coating Across Houston & Fort Bend","subheadline":"Family-run mobile detailing that comes straight to your home or office. Showroom gloss, deep interior resets, and multi-year ceramic protection.","offerPrice":"$850","carePrice":"$149/mo","services":[{"title":"Multi-Year Ceramic Coating ($500–$2,000)","desc":"Hydrophobic paint protection with machine gloss enhancement built for Houston sun and rain."},{"title":"Full Interior & Exterior Reset","desc":"Steam sanitization, leather conditioning, pet-hair removal, clay bar, and sealant at your driveway."},{"title":"Fleet & Maintenance Wash Plans","desc":"Recurring bi-weekly or monthly upkeep to keep daily drivers and luxury vehicles spotless."}],"priority":2,"verifiedPain":"Listed website is HTTP-only and completely down (HTTP 000) despite 5.0★ reputation and high-ticket ceramic coating jobs ($500-$2,000).","email":null,"website":"http://www.fathersonsmobiledetailinghouston.com/"},{"businessName":"Elite Mobile Detailers Houston","vertical":"auto_remodel","category":"Mobile Ceramic Coating & Detailing","city":"Louisiana St, Houston, TX 77006","phone":"(713) 574-7724","rating":"4.9★ (51 reviews)","reviewCount":"","headline":"At-Home Ceramic Coating & Luxury Detailing in Central Houston","subheadline":"Trusted by 50+ five-star Houston drivers near 77006. Transparent 1-Year, 2-Year, and 5-Year ceramic packages—booked online in 30 seconds.","offerPrice":"$750","carePrice":"$149/mo","services":[{"title":"1-Year / 2-Year / 5-Year Ceramic Tiers","desc":"Clear upfront pricing by vehicle size with paint decontamination and UV gloss lock."},{"title":"1-Step & 2-Step Paint Correction","desc":"Remove swirl marks, oxidation, and wash marring for mirror-like reflections."},{"title":"Mobile Executive Interior Detail","desc":"Deep carpet extraction, UV trim dressing, and odor elimination right where you park."}],"priority":3,"verifiedPain":"Listed website failed live check (HTTP 000); directories show 'Call to Book' with zero online booking for $500-$2,000 ceramic coating packages.","email":null,"website":"https://www.elitemdetailers.com/"},{"businessName":"Trusted Roofing","vertical":"home_services","category":"Roof Repair & Storm Restoration","city":"6121 Pinemont Dr Ste K, Houston, TX 77092 (Oak Forest / Garden Oaks)","phone":"(713) 471-4139","rating":"Claimed Yelp listing, active Houston crews","reviewCount":"","headline":"20+ Years Protecting Oak Forest, Garden Oaks & Houston Roofs","subheadline":"Family-owned residential and commercial roofing based on Pinemont Dr. Book a free 60-second storm & hail inspection with photo documentation.","offerPrice":"$999","carePrice":"$149/mo","services":[{"title":"Free Storm, Hail & Wind Inspections","desc":"Detailed photo report of shingle, flashing, and decking condition—zero high-pressure sales."},{"title":"Full Roof Replacement & Upgrades","desc":"Architectural shingles, standing-seam metal, and impact-resistant systems built for Gulf Coast weather."},{"title":"Fast Leak Repair & Commercial Flat Roofs","desc":"Stop active leaks fast with durable repairs backed by 20+ years of local craftsmanship."}],"priority":4,"verifiedPain":"No discoverable modern website or online storm/roof inspection funnel—losing high-ticket $8k-$20k Houston roof jobs to competitors.","email":null,"website":null},{"businessName":"H-Town AC and Plumbing","vertical":"home_services","category":"24/7 Emergency AC & Plumbing","city":"Houston, TX","phone":"(832) 404-2062","rating":"4.8★ (470 reviews)","reviewCount":"","headline":"470+ Reviews Strong — Fast Houston AC Repair & Plumbing Dispatch","subheadline":"Beat the Houston heat with same-day HVAC diagnostics, AC replacements, and full-service plumbing. Upfront flat-rate quotes before we turn a wrench.","offerPrice":"$999","carePrice":"$149/mo","services":[{"title":"Same-Day AC Repair & Tune-Ups","desc":"Rapid cooling restoration for all major HVAC brands with stocked service trucks across Houston."},{"title":"High-Efficiency System Replacement","desc":"Right-sized SEER2 installs engineered to lower Texas summer electric bills."},{"title":"Full Residential Plumbing & Drains","desc":"Water heaters, leak repairs, clogged drains, and emergency dispatch under one trusted roof."}],"priority":5,"verifiedPain":"Listed domain redirects to insecure http://htownservices.com/ and failed live check; huge review volume leaking leads.","email":null,"website":"https://htownacrepair.com/"},{"businessName":"Houston Auto Details","vertical":"auto_remodel","category":"Luxury Paint Correction & Ceramic Coating","city":"Echo Harbor, Friendswood, TX 77546","phone":"(832) 873-6645","rating":"5.0★ (120 reviews)","reviewCount":"","headline":"5.0★ Ceramic Coating & Paint Correction in Friendswood & Houston","subheadline":"Trusted by 120+ Porsche, exotic, and truck owners. Precision paint correction, ceramic protection, and concierge-level detailing.","offerPrice":"$750","carePrice":"$149/mo","services":[{"title":"Showroom Paint Correction","desc":"Multi-stage machine polishing to restore deep clarity on dark, exotic, and daily-driver finishes."},{"title":"Pro-Grade Ceramic Coating","desc":"Extreme chemical resistance, effortless washing, and long-term gloss protection."},{"title":"Complete Interior Preservation","desc":"Gentle leather care, Alcantara cleaning, and matte OEM-finish protection."}],"priority":6,"verifiedPain":"Heavy 2.25MB Wix template; high-ticket ceramic coating & paint correction (Porsche/Silverado clients) prime for speed/conversion overhaul + Reels pack.","email":null,"website":"https://houstonautodetails.com/"},{"businessName":"The Plumbing Guy","vertical":"home_services","category":"Master Plumber — Meyerland & SW Houston","city":"Meyerland / SW Houston, TX 77096","phone":"(713) 771-8000","rating":"4.7★ (50 reviews)","reviewCount":"","headline":"25+ Years of Honest Master Plumbing in Meyerland & Bellaire","subheadline":"Owned and operated by Paul & Shelley. Personal service, fair local pricing, and reliable water heater & pipe repairs across SW Houston.","offerPrice":"$750","carePrice":"$149/mo","services":[{"title":"Water Heater Repair & Replacement","desc":"Fast diagnostics and clean installations for standard and tankless units."},{"title":"Leak Detection & Sewer Solutions","desc":"Pinpoint hidden leaks and clear stubborn lines without tearing up your home unnecessarily."},{"title":"Fixtures, Toilets & Gas Lines","desc":"Licensed Master Plumber workmanship for everyday repairs and remodel upgrades."}],"priority":7,"verifiedPain":"Relies on Yelp/word-of-mouth with no modern owned website or online water-heater/emergency booking page.","email":null,"website":null},{"businessName":"Johnny's Roofing and Storm Restoration","vertical":"home_services","category":"Bilingual Roof & Storm Restoration","city":"Katy / Greater Houston, TX","phone":"(281) 673-9659","rating":"4.9★ (85 reviews)","reviewCount":"","headline":"Katy & Greater Houston Storm Restoration — Hablamos Español","subheadline":"Family-owned for 20+ years. Free roof inspections, honest repair-vs-replace assessments, and fast storm restoration in English & Spanish.","offerPrice":"$850","carePrice":"$149/mo","services":[{"title":"Free Roof & Storm Inspection (Gratis)","desc":"Thorough shingle, ridge, and attic inspection with clear photos and upfront estimates."},{"title":"Hail & Wind Damage Restoration","desc":"Complete storm restoration and insurance-ready documentation from start to final walkthrough."},{"title":"Residential Roof Replacement & Repairs","desc":"Durable roofing systems installed cleanly by experienced local crews."}],"priority":8,"verifiedPain":"Actively paying/relying on Yelp quotes instead of an owned bilingual storm-restoration inspection funnel.","email":null,"website":null},{"businessName":"Aesthetica MD Spa","vertical":"medspa","category":"Medical Aesthetics & Body Contouring","city":"Energy Corridor, Houston, TX 77079","phone":"(832) 970-4956","rating":"Active IG med spa","reviewCount":"","headline":"Elevated Medical Aesthetics in Houston’s Energy Corridor","subheadline":"Personalized injectables, medical-grade skincare, and non-invasive body contouring in 77079. Request your private consultation in 30 seconds.","offerPrice":"$999","carePrice":"$149/mo","services":[{"title":"Precision Injectables & Facial Balancing","desc":"Subtle, natural-looking tox and dermal filler protocols tailored to your features."},{"title":"Advanced Skin Rejuvenation","desc":"Clinical facials, microneedling, and laser resurfacing for luminous, even skin tone."},{"title":"Non-Invasive Body Contouring","desc":"Targeted sculpting and tightening plans with zero surgical downtime."}],"priority":9,"verifiedPain":"High-ticket skincare & body contouring ($500-$3,000+); ideal for luxury consultation booking funnel + DFY Reels pack.","email":null,"website":"Instagram: @aestheticamdspa"},{"businessName":"The MedSpa TX","vertical":"medspa","category":"Boutique Aesthetics by Nurse Rania & Nurse Hala","city":"Houston, TX","phone":"","rating":"Active IG boutique aesthetics clinic","reviewCount":"","headline":"Boutique Aesthetics & Natural Injectables in Houston","subheadline":"Led by Nurse Rania & Nurse Hala (@themedspatx). Artful, anatomy-first facial aesthetics and glow-focused treatments—book directly from Instagram.","offerPrice":"$999","carePrice":"$149/mo","services":[{"title":"Signature Lip & Facial Balancing","desc":"Custom nurse-injector plans focused on refined, natural proportions."},{"title":"Wrinkle Relaxers & Preventative Care","desc":"Soft, expressive results tailored to your muscle movement and goals."},{"title":"Clinical Glow & Skin Tightening","desc":"Collagen-stimulating treatments designed for camera-ready radiance."}],"priority":10,"verifiedPain":"Boutique injector duo; high-margin aesthetic treatments prime for a high-converting IG bio booking site + DFY Reels production.","email":null,"website":"Instagram: @themedspatx"}];
+    const tbody = document.getElementById("leadBody");
+    function render(filter) {
+      const list = filter === "all" ? LEADS : LEADS.filter(l => l.vertical === filter);
+      tbody.innerHTML = list.map(l => `
+        <tr>
+          <td><strong>#${l.priority}</strong></td>
+          <td><strong>${l.businessName}</strong><br/><span class="badge">${l.category}</span></td>
+          <td>${l.phone || "IG / Directory"}${l.email ? "<br/>" + l.email : ""}</td>
+          <td>${l.rating}</td>
+          <td style="color:#94a3b8; max-width:340px;">${l.verifiedPain}</td>
+          <td style="color:#34d399; font-weight:700; white-space:nowrap;">${l.offerPrice}</td>
+        </tr>
+      `).join("");
+    }
+    document.querySelectorAll(".chip").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".chip").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        render(btn.dataset.v);
+      });
+    });
+    render("all");
+  </script>
+</body>
+</html>
