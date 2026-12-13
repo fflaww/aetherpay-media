@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>The Houston Medical Spa — River Oaks / Galleria, Houston, TX | Custom Site Preview</title>
+  <meta name="description" content="Fast scheduling, transparent pricing, and 5-star service across River Oaks / Galleria, Houston, TX. Request your quote in 30 seconds." />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"The Houston Medical Spa","address":{"@type":"PostalAddress","addressLocality":"River Oaks / Galleria, Houston, TX"}}</script>
+  <style>
+    :root {
+      --bg: #14110f;
+      --surface: #1f1a17;
+      --text: #faf7f2;
+      --muted: #b8aea4;
+      --accent: #d4a373;
+      --accent-text: #14110f;
+      --border: rgba(255,255,255,0.1);
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif; line-height: 1.55; }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+
+    /* Spec Claim Bar */
+    .spec-bar {
+      background: linear-gradient(90deg, #10b981, #059669);
+      color: #03150e;
+      font-size: 0.84rem;
+      font-weight: 700;
+      padding: 10px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      text-align: center;
+    }
+    .spec-bar button {
+      background: #03150e;
+      color: #fff;
+      border: none;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.8rem;
+      cursor: pointer;
+    }
+
+    /* Nav */
+    .nav {
+      border-bottom: 1px solid var(--border);
+      padding: 16px 0;
+      position: sticky;
+      top: 0;
+      background: rgba(12, 19, 34, 0.9);
+      backdrop-filter: blur(10px);
+      z-index: 20;
+    }
+    .nav-inner { display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; }
+    .logo { font-weight: 800; font-size: 1.15rem; letter-spacing: -0.02em; }
+    .nav-cta { display: flex; align-items: center; gap: 10px; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 11px 18px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      cursor: pointer;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: var(--accent-text);
+      border-color: var(--accent);
+    }
+
+    /* Hero */
+    .hero { padding: 56px 0 44px; display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 32px; align-items: center; }
+    @media (max-width: 840px) { .hero { grid-template-columns: 1fr; padding: 34px 0; } }
+    .badge {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--accent);
+      background: rgba(255,255,255,0.06);
+      border: 1px solid var(--border);
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    .hero h1 { margin: 0 0 14px; font-size: clamp(1.9rem, 4vw, 3rem); line-height: 1.1; letter-spacing: -0.03em; }
+    .hero p { margin: 0 0 22px; color: var(--muted); font-size: 1.05rem; }
+    .trust-row { display: flex; gap: 16px; flex-wrap: wrap; margin-top: 18px; font-size: 0.86rem; color: var(--text); font-weight: 600; }
+
+    /* Lead Form Card */
+    .form-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      box-shadow: 0 18px 40px rgba(0,0,0,0.35);
+    }
+    .form-card h2 { margin: 0 0 6px; font-size: 1.2rem; }
+    .form-card p { margin: 0 0 16px; font-size: 0.86rem; color: var(--muted); }
+    .field { margin-bottom: 12px; }
+    .field label { display: block; font-size: 0.78rem; font-weight: 600; color: var(--muted); margin-bottom: 4px; }
+    .field input, .field textarea, .field select {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-size: 0.92rem;
+      font-family: inherit;
+    }
+
+    /* Services */
+    .section { padding: 44px 0; border-top: 1px solid var(--border); }
+    .section h2 { margin: 0 0 8px; font-size: 1.65rem; letter-spacing: -0.02em; }
+    .section-sub { margin: 0 0 24px; color: var(--muted); }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+    @media (max-width: 760px) { .grid-3 { grid-template-columns: 1fr; } }
+    .service-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+    }
+    .service-card h3 { margin: 0 0 8px; font-size: 1.05rem; }
+    .service-card p { margin: 0; font-size: 0.88rem; color: var(--muted); }
+
+    /* Mobile Sticky Bar */
+    .mobile-sticky {
+      display: none;
+      position: fixed;
+      bottom: 0; left: 0; right: 0;
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      padding: 10px 14px;
+      gap: 10px;
+      z-index: 40;
+    }
+    @media (max-width: 640px) {
+      .mobile-sticky { display: flex; }
+      body { padding-bottom: 68px; }
+    }
+    .mobile-sticky a, .mobile-sticky button { flex: 1; }
+
+    /* Modal */
+    .modal-bg {
+      position: fixed; inset: 0; background: rgba(0,0,0,0.78);
+      display: none; align-items: center; justify-content: center; padding: 20px; z-index: 90;
+    }
+    .modal-bg.open { display: flex; }
+    .modal {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
+      max-width: 480px; width: 100%; padding: 24px;
+    }
+    .footer { border-top: 1px solid var(--border); padding: 26px 0 40px; color: var(--muted); font-size: 0.82rem; }
+  </style>
+</head>
+<body>
+  <div class="spec-bar">
+    <span>Custom Redesign Preview Built for The Houston Medical Spa · Launch live on your domain in 24h · $750–$1,500 depending on the job · fully customizable</span>
+    <button type="button" onclick="document.getElementById('claimModal').classList.add('open')">Claim This Site</button>
+  </div>
+
+  <header class="nav">
+    <div class="container nav-inner">
+      <div class="logo">The Houston Medical Spa</div>
+      <div class="nav-cta">
+        
+        <a class="btn btn-primary" href="#quote">Book Consultation</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <span class="badge">Board-Guided Treatments · Personalized Care</span>
+        <h1>River Oaks / Galleria, Houston, TX&#39;s Trusted Med Spa &amp; Injectables Experts—Done Right the First Time</h1>
+        <p>Fast scheduling, transparent pricing, and 5-star service across River Oaks / Galleria, Houston, TX. Request your quote in 30 seconds.</p>
+        <div style="display:flex; gap:12px; flex-wrap:wrap;">
+          <a class="btn btn-primary" href="#quote">Book Consultation</a>
+          
+        </div>
+        <div class="trust-row">
+          <span>Top-Rated Local Business</span>
+          <span>Serving River Oaks / Galleria, Houston, TX &amp; Surrounding Areas</span>
+        </div>
+      </div>
+
+      <div class="form-card" id="quote">
+        <h2>Book Consultation</h2>
+        <p>Fast response from the The Houston Medical Spa team. Zero obligation.</p>
+        <form onsubmit="event.preventDefault(); this.innerHTML='<p style=\'color:#34d399;font-weight:700\'>Request received! A member of our team will reach out shortly.</p>';">
+          <div class="field">
+            <label>Your Name</label>
+            <input type="text" required placeholder="Full name" />
+          </div>
+          <div class="field">
+            <label>Phone or Email</label>
+            <input type="text" required placeholder="(555) 123-4567" />
+          </div>
+          <div class="field">
+            <label>How can we help?</label>
+            <textarea rows="3" placeholder="Tell us what you need and your preferred timing..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;">Book Consultation &rarr;</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Core Services in River Oaks / Galleria, Houston, TX</h2>
+      <p class="section-sub">Built to convert mobile visitors into booked calls and quote requests.</p>
+      <div class="grid-3">
+        
+          <div class="service-card">
+            <h3>Injectables &amp; Facial Balancing</h3>
+            <p>Natural-looking wrinkle relaxers and dermal fillers tailored to your facial anatomy.</p>
+          </div>
+        
+          <div class="service-card">
+            <h3>Laser &amp; Skin Rejuvenation</h3>
+            <p>Medical-grade resurfacing, microneedling, and tone-evening protocols with minimal downtime.</p>
+          </div>
+        
+          <div class="service-card">
+            <h3>Body Contouring &amp; Wellness</h3>
+            <p>Non-invasive sculpting and customized wellness plans built around your goals.</p>
+          </div>
+        
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <strong>The Houston Medical Spa</strong> · River Oaks / Galleria, Houston, TX <br />
+      Concept redesign preview prepared by <a href="https://instagram.com/aetherpaymedia" target="_blank" rel="noopener" style="color:var(--accent);">AetherPay Media (@aetherpaymedia)</a>.
+    </div>
+  </footer>
+
+  <div class="mobile-sticky">
+    
+    <a class="btn btn-primary" href="#quote">Book Consultation</a>
+  </div>
+
+  <div class="modal-bg" id="claimModal" onclick="if(event.target===this)this.classList.remove('open')">
+    <div class="modal">
+      <h3 style="margin:0 0 8px;">Launch This Site on Your Domain Tomorrow</h3>
+      <p style="margin:0 0 14px; color:var(--muted); font-size:0.9rem;">
+        Built specifically for <strong>The Houston Medical Spa</strong>. Includes your real photos, live lead routing to your phone/email, SSL, mobile optimization, and domain hookup.
+      </p>
+      <ul style="margin:0 0 16px; padding-left:18px; font-size:0.88rem;">
+        <li><strong>$750–$1,500</strong> depending on the job — one-time build &amp; live domain launch</li><li><strong>Fully customizable</strong> — we can change colors, photos, layout, services, anything you want</li>
+        <li>Optional <strong>$149/mo</strong> — hosting, updates &amp; conversion tweaks</li>
+        <li>Need Reels &amp; Instagram growth too? Ask about our DFY Reels add-on</li>
+        <li><strong>Fastest launch:</strong> Include your business name &amp; domain in the Cash App note</li>
+        <li><strong>Zelle also accepted</strong> — DM @aetherpaymedia or reply for Zelle details</li>
+      </ul>
+      <div style="display:flex; gap:10px; flex-wrap:wrap; justify-content:flex-end;">
+        <button type="button" class="btn" onclick="document.getElementById('claimModal').classList.remove('open')">Close</button>
+        <a class="btn btn-primary" href="https://cash.app/$fireffl" target="_blank" rel="noopener">Pay via Cash App ($fireffl)</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
